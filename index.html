@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MY Store</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<div id="app"></div>
+<section class="db" aria-label="What the database did">
+  <div class="db-in">
+    <p class="sql" id="sql" role="status"></p>
+    <button type="button" id="sql-fold" aria-expanded="false">Show the SQL</button>
+    <button type="button" id="map-open">See the 19 tables</button>
+  </div>
+</section>
+<dialog id="map" aria-labelledby="map-title">
+  <div class="map-head"><h2 id="map-title">19 tables, 21 foreign keys</h2><button type="button" class="btn" id="map-close">Close</button></div>
+  <p id="map-note">Choose a table to see which ones it is linked to.</p>
+  <div class="tables"></div>
+</dialog>
+<noscript>This demo needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
